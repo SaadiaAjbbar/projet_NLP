@@ -2,3 +2,10 @@ data/raw/
 .venv/
 __pycache__/
 .ipynb_checkpoints/
+# Generated processed data
+data/processed/
+
+# Generated machine learning models and arrays
+artifacts/**/*.keras
+artifacts/**/*.model
+artifacts/**/*.npy
